@@ -8,6 +8,9 @@ My first hands-on Web Application Penetration Testing &amp; Vulnerability Assess
 **Testing Environment:** Kali Linux  
 **Testing Approach:** Black-box security assessment  
 **Milestone:** 1 – Reconnaissance and Security Assessment
+**Milestone:** 2 – Crack the encryption on all 3 retrieved files
+**Milestone:** 3 – Critical data exposure on the client server
+**Milestone:** 4 – Detailed Penetration Testing Report
 
 ## 1. Project Overview
 
