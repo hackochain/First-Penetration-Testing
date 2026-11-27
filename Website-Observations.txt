@@ -1,0 +1,11 @@
+M1 - PUBLIC WEBSITE OBSERVATIONS
+
+1. Homepage accessible.
+2. Staff Login page identified.
+3. Patient Portal page identified.
+4. Staff ID and password fields present.
+5. Patient username and password fields present.
+6. Show-password option present.
+7. Contact page contains public hospital information.
+
+Status: Authentication vulnerabilities not yet verified.

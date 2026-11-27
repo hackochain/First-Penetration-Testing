@@ -1,0 +1,21 @@
+PATIENT PORTAL - HTML INSPECTION
+
+Form Method: POST
+Form Action: login.php
+
+Username:
+Type: text
+ID: username
+Name: username
+
+Password:
+Type: password
+ID: password
+Name: password
+
+Autocomplete: off
+Show Password: Present
+Submit Button: Sign in
+
+Status: Public authentication interface identified.
+No authentication vulnerability confirmed.

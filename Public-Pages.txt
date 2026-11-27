@@ -1,0 +1,25 @@
+PUBLIC PAGE HTTP ASSESSMENT
+
+Target: medirozahospital.com
+
+1. index.html
+Status: HTTP 200
+Size: 5445 bytes
+
+2. about.html
+Status: HTTP 200
+Size: 2992 bytes
+
+3. doctors.html
+Status: HTTP 200
+Size: 3142 bytes
+
+4. contact.html
+Status: HTTP 200
+Size: 2633 bytes
+
+Web Server: LiteSpeed
+
+Conclusion:
+All four publicly advertised pages responded successfully.
+No access-control vulnerability confirmed.

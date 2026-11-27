@@ -1,0 +1,17 @@
+MEDIROZA HOSPITAL - ENTRY POINT INVENTORY
+
+1. Homepage
+2. Staff Login
+3. Patient Portal
+4. Appointment Booking
+5. Contact Page
+
+Staff Login:
+POST login.php
+
+Patient Portal:
+POST login.php
+
+Assessment status:
+Public interfaces identified.
+Authentication vulnerabilities not yet confirmed.

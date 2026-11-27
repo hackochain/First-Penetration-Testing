@@ -1,0 +1,21 @@
+STAFF LOGIN - HTML INSPECTION
+
+Form Method: POST
+Form Action: login.php
+
+Field 1:
+Type: text
+ID: username
+Name: username
+Autocomplete: off
+
+Field 2:
+Type: password
+ID: password
+Name: password
+Autocomplete: off
+
+Submit Button: Sign in
+
+Status: Public login interface identified.
+No authentication vulnerability confirmed.
